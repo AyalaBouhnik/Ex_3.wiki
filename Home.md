@@ -4,7 +4,11 @@ In this assignment (-'3') we will implement directed weighted graph in python pr
 
 here there is a graph of the compares that we did. It goes by order- first Java, second- our graph and third- NetworkX. Notice: we compared connected component just in Java and in our graph. 
 
-![](https://user-images.githubusercontent.com/74878247/104652640-19b70100-56c2-11eb-99f1-461850d53f49.jpeg)
+![](https://user-images.githubusercontent.com/74878247/104652640-19b70100-56c2-11eb-99f1-461850d53f49.jpeg) 
+
+The computer details that we did the comparisons on -
+
+![](https://user-images.githubusercontent.com/74878247/104924763-912caf00-59a6-11eb-82e8-6d2b6d58ed75.PNG)
 
 the main methods we have in the DiGraph class are:
 
